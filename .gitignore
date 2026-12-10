@@ -14,3 +14,11 @@ venv/
 .astro/
 airflow_settings.yaml
 .DS_Store
+
+*.pem
+*.key
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
