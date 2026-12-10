@@ -1,0 +1,16 @@
+.env
+*.pem
+*.csv
+!artifacts/.gitkeep
+data/*
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+*.joblib
+*.tar.gz
+__pycache__/
+.venv/
+venv/
+.astro/
+airflow_settings.yaml
+.DS_Store
